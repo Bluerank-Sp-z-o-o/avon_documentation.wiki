@@ -40,7 +40,7 @@ event: "dlReadyImpressions",
 ## Clicking on a specific product from the listing
 The following code measures a click on a product link displayed in a broshure  
   
-**Firing:** click
+**Firing:** click  
 **Location:** listing
 ```
 dataLayer.push({
