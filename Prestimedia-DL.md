@@ -5,7 +5,7 @@ The following code measures the impression of a product in a listing.
   
 **Firing:** after displaying a brochur page when product is visible  
 **Location:** every product page with visible products
-```
+```js
 dataLayer.push({  
 event: "dlReadyImpressions",  
   ecommerce: {  
@@ -42,7 +42,7 @@ The following code measures a click on a product link displayed in a broshure
   
 **Firing:** click  
 **Location:** listing
-```
+```js
 dataLayer.push({
   event: "dlClickReady",
   ecommerce: {
