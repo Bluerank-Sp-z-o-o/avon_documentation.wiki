@@ -1,6 +1,6 @@
 Wstęp
 
-## Measuring product impressions on listings
+## dlReadyImpressions
 The following code measures the impression of a product in a listing.  
   
 **Firing:** after displaying a brochur page when product is visible  
@@ -37,7 +37,7 @@ event: "dlReadyImpressions",
 ```
 [image_example](https://github.com/Bluerank-Sp-z-o-o/avon_documentation/assets/131984930/ee6fa427-fb0a-4c5b-b4ac-b7362448b2e0)
 
-## Clicking on a specific product from the listing
+## dlClickReady
 The following code measures a click on a product link displayed in a broshure  
   
 **Firing:** click  
